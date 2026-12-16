@@ -31,9 +31,12 @@ Mechatronics Engineer (UFSC, 2026) and Firmware Engineer at [Binho](https://binh
 
 ### 🌐 Open source
 
-* **Zephyr RTOS** — [`drivers: dp: MCX backend for the SWD bit-bang driver`](https://github.com/zephyrproject-rtos/zephyr/pull/118876) (merged)
-* [**fieldhand-agent**](https://github.com/Abnersouza7/fieldhand-agent) — remote shell and health checks for Linux devices in the field (Go)
-* [**meetrec**](https://github.com/Abnersouza7/meetrec) — local call recorder with live transcription (Linux)
+| Project | What it is |
+| --- | --- |
+| [**Zephyr RTOS #118876**](https://github.com/zephyrproject-rtos/zephyr/pull/118876) | MCX backend for the SWD bit-bang driver (merged upstream) |
+| [**fieldhand-agent**](https://github.com/Abnersouza7/fieldhand-agent) | Remote shell and health checks for Linux devices in the field (Go) |
+| [**meetrec**](https://github.com/Abnersouza7/meetrec) | Local call recorder with live transcription (Linux) |
+| [**vTaskSoS**](https://github.com/Abnersouza7/TrabalhoFinalSTR) | Real-time scheduling on FreeRTOS: Rate Monotonic, priority inheritance |
 
 ---
 
@@ -41,22 +44,17 @@ Mechatronics Engineer (UFSC, 2026) and Firmware Engineer at [Binho](https://binh
 
 * **B.Eng. Mechatronics Engineering** · UFSC — completed 2026
 * **Undergraduate Researcher** · UFSC Embedded Systems Lab — formal verification of real-time scheduling
-* [**vTaskSoS**](https://github.com/Abnersouza7/TrabalhoFinalSTR) — real-time scheduling on FreeRTOS
 * **Terra Team (RoboSub)** — embedded lead, then project lead, autonomous submarine
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
+[![Tech](https://skillicons.dev/icons?i=c,cpp,python,rust,go,linux,arch,git,githubactions)](https://skillicons.dev)
 
-**Embedded & RTOS**
-![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-3F3F3F?style=for-the-badge&logo=zephyr&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-3F3F3F?style=for-the-badge&logo=freertos&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white) ![NXP](https://img.shields.io/badge/NXP_MCX-F9B500?style=for-the-badge&logoColor=black) ![Espressif](https://img.shields.io/badge/Espressif-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
+**Embedded & RTOS** — `Zephyr` · `FreeRTOS` · `STM32` · `NXP MCX` · `ESP32`
 **Buses** — `I3C` · `I2C` · `SPI` · `UART` · `CAN FD`
 **Formal Methods** — `TLA+` · `UPPAAL`
-**Environment** — `Arch Linux` · `Hyprland` · `Git`
 
 ---
 
@@ -74,6 +72,8 @@ Mechatronics Engineer (UFSC, 2026) and Firmware Engineer at [Binho](https://binh
 <p align="center">
   <img src="https://raw.githubusercontent.com/Abnersouza7/Abnersouza7/main/github-metrics.svg" alt="GitHub metrics" />
 </p>
+
+<p align="center">📍 Brazil · Open to talking about firmware, I3C and Zephyr</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/abnersouza7"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
